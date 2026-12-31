@@ -27,6 +27,8 @@ jobs:
           - 23
           - 24
           - 25
+          - 26
+          - 27
 
           - 8-jre
           - 11-jre
@@ -38,6 +40,8 @@ jobs:
           - 23-jre
           - 24-jre
           - 25-jre
+          - 26-jre
+          - 27-jre
 
           - 17-graalvm
           - 20-graalvm
@@ -46,6 +50,8 @@ jobs:
           - 23-graalvm
           - 24-graalvm
           - 25-graalvm
+          - 26-graalvm
+          - 27-graalvm
 
           - 17-graalvm-slim
           - 20-graalvm-slim
@@ -54,6 +60,8 @@ jobs:
           - 23-graalvm-slim
           - 24-graalvm-slim
           - 25-graalvm-slim
+          - 26-graalvm-slim
+          - 27-graalvm-slim
 
           - 17-g-thanos
           - 20-g-thanos
@@ -62,6 +70,8 @@ jobs:
           - 23-g-thanos
           - 24-g-thanos
           - 25-g-thanos
+          - 26-g-thanos
+          - 27-g-thanos
     steps:
       - uses: actions/checkout@v4
       - uses: docker/setup-qemu-action@v3
